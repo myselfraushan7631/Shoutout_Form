@@ -1,0 +1,20 @@
+[2025-04-11 22:17:18] [INFO] Shoutout #39 successfully added to database
+[2025-04-11 22:17:18] [INFO] Attempting to send email to: vignesh.govindaraj@vdartinc.com
+[2025-04-11 22:17:20] [WARNING] Failed to send using mail(), trying alternative method
+[2025-04-11 22:17:20] [INFO] Email queued for alternative delivery to: vignesh.govindaraj@vdartinc.com
+[2025-04-11 22:17:20] [INFO] Email notification for shoutout #39 sent successfully
+[2025-04-11 22:20:04] [INFO] Shoutout #40 successfully added to database
+[2025-04-11 22:20:04] [INFO] Attempting to send email to: vigneshg463@gmail.com
+[2025-04-11 22:20:06] [WARNING] Failed to send using mail(), trying alternative method
+[2025-04-11 22:20:06] [INFO] Email queued for alternative delivery to: vigneshg463@gmail.com
+[2025-04-11 22:20:06] [INFO] Email notification for shoutout #40 sent successfully
+[2025-04-11 22:26:07] [INFO] Shoutout #41 successfully added to database
+[2025-04-11 22:26:07] [INFO] Attempting simple email to: vigneshg463@gmail.com
+[2025-04-11 22:26:09] [WARNING] Simple mail delivery failed
+[2025-04-11 22:26:09] [WARNING] Mail function failed, storing email for later processing
+[2025-04-11 22:26:09] [INFO] Email data stored for later processing
+[2025-04-11 22:30:29] [INFO] Shoutout #42 successfully added to database
+[2025-04-11 22:30:29] [INFO] Attempting simple email to: vigneshg463@gmail.com
+[2025-04-11 22:30:31] [WARNING] Simple mail delivery failed
+[2025-04-11 22:30:31] [WARNING] Mail function failed, storing email for later processing
+[2025-04-11 22:30:31] [INFO] Email data stored for later processing

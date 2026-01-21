@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "$2y$10$b75ygG1v\/NisbLVuNU5aKOpl\/kDqnYNIR.d\/3XdXAI53sZLvepkpy",
+        "name": "Admin",
+        "role": "admin",
+        "email": "admin@example.com",
+        "is_admin": true
+    },
+    {
+        "id": 2,
+        "username": "user",
+        "password": "$2y$10$NowoV37otGcQVD4mTezziOqsUrXPdawYJ0qGyp6ItFMow.03H1kk2",
+        "name": "User",
+        "email": "user@example.com",
+        "is_admin": false
+    },
+    {
+        "name": "Vignesh G",
+        "email": "vignesh.govindaraj@vdartinc.com",
+        "password": "$2y$10$fz26pXnFRTPSlCbR24qslOgyVUXAhDEXceP2kZBajpkl0loMwPRGy",
+        "role": "user",
+        "created_at": "2025-04-17 23:21:06"
+    },
+    {
+        "name": "Lyn Aloysious George",
+        "email": "lyn.g@vdartinc.com",
+        "password": "$2y$10$n1D5081kiDfjTZ10PakJ3Oy2tUHpRPdCDZMRMWKBSqneSkgi9BKh6",
+        "role": "user",
+        "created_at": "2025-04-18 21:21:20"
+    },
+    {
+        "name": "Nebula Nancy Siron MK",
+        "email": "nancy.m@vdartinc.com",
+        "password": "$2y$10$n9yT4aocdbifRcXp5ojFOuro9jUak0d6Etv8ISJf.9qwz0fApesFG",
+        "role": "user",
+        "created_at": "2025-04-18 21:21:24"
+    },
+    {
+        "name": "Swarnabharathi Muthukumar",
+        "email": "swarnabharathi.m@vdartinc.com",
+        "password": "$2y$10$xg1Q\/0\/skKjIA16xCHyO5uaVfRA3Ru7xOSf0yetmgakokRYRBNSOa",
+        "role": "user",
+        "created_at": "2025-04-18 21:25:38"
+    },
+    {
+        "name": "SAPTHARISHI LS",
+        "email": "rishi.v@vdartinc.com",
+        "password": "$2y$10$sDaNOK.s.SA1F99iERAwLe17zuUvod.Aa6t79jRfzswYKS.CmtB7C",
+        "role": "user",
+        "created_at": "2025-04-18 21:27:50"
+    },
+    {
+        "name": "Saran",
+        "email": "saranraj.s@vdartinc.com",
+        "password": "$2y$10$Q0jJrL5abUKpw1MGCWfGquN7IPIEpJUFCTOsRRjNAC3EaMaH9vzWe",
+        "role": "user",
+        "created_at": "2025-04-18 21:41:25"
+    },
+    {
+        "name": "Ibrahim Khaleelullah",
+        "email": "ibrahim@vdartinc.com",
+        "password": "$2y$10$DFJ357OvRJPj\/9FNqGbpx.J5xrw3r21tIPk7RaNFeIIRXsW.rskgC",
+        "role": "user",
+        "created_at": "2025-04-21 10:50:14"
+    },
+    {
+        "name": "Hari Hara Anand",
+        "email": "anand.a@vdartinc.com",
+        "password": "$2y$10$JupSbc5UU82PHtR5ClDh1OMcCbxf6oe\/GzjhooIs.ZOQXykxUeS4.",
+        "role": "user",
+        "created_at": "2025-04-21 15:47:24"
+    },
+    {
+        "name": "Maria Leo S",
+        "email": "leo.s@vdartinc.com",
+        "password": "$2y$10$vXHI2EsicJ2PwiBOi\/jb4.cEG84KyEGwvtXCUJB0Ji.vJf4c5AIoa",
+        "role": "user",
+        "created_at": "2025-04-21 15:51:19"
+    }
+]
